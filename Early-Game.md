@@ -106,5 +106,6 @@ Just because you are safe and sound, doesn't mean you can stop working! To pass 
 <p align="center"><i>
 Cooking cobblestone on the campfire
 </p>
-Eventually, you will want at least 4 campfires at once to cook cobblestone.\
+Eventually, you will want at least 4 campfires at once to cook cobblestone.
+
 Alternatively while you wait for the cobblestone to cook, you can turn the extra gravel from earlier into some useful flint, as you are likely going to go through a ton of flint tools.
