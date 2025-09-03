@@ -37,10 +37,6 @@ Breaking logs while holding flint will drop 0-2 sticks. Try to acquire 16-20 sti
 alt="getting-sticks">
 </p>
 
-<p align="center"><i>
-Gathering sticks at a nearby tree
-</p>
-
 After collecting your sticks, you will need to craft your first tool, the flint knife!
 <p align="center">
     <img width="152" src="https://github.com/user-attachments/assets/01529937-9f78-420a-9805-c95bc43403fb" 
