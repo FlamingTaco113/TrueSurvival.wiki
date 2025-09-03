@@ -108,4 +108,60 @@ Cooking cobblestone on the campfire
 </p>
 Eventually, you will want at least 4 campfires at once to cook cobblestone.
 
-Alternatively while you wait for the cobblestone to cook, you can turn the extra gravel from earlier into some useful flint, as you are likely going to go through a ton of flint tools.
+Alternatively while you wait for the cobblestone to cook, you can turn the extra gravel from earlier into some useful flint, as you are likely going to go through a ton of flint tools.  
+  
+Once it reaches morning, you will likely need to solve your water issue. 
+You will need to look for cows to find some leather (while looking for cows, grab some wool along the way!).  
+<p align="center">
+<img width="480" alt="killing-cow" src="https://github.com/user-attachments/assets/0cda071b-6892-4557-99f4-371b687f4a06" />
+<img width="480" alt="killing-sheep" src="https://github.com/user-attachments/assets/3e5a5f20-c47e-4b48-9536-a521308e7bdc" />
+</p>
+<p align="center"><i>
+An unsuspecting cow and sheep
+</p>
+Gather two leather from the cows, as well as some plant string to craft a canteen. You can get rabbit hide by crafting one leather, and a flint.  
+<p align="center"><i>
+<img width="152" height="76" alt="rabbit-hide-recipe" src="https://github.com/user-attachments/assets/6bbb1081-a4d1-4b33-b15e-c40e335aef73" />
+<img width="152" height="76" alt="canteen-recipe" src="https://github.com/user-attachments/assets/b2f10619-b950-4033-bd8f-b4a4279c3c18" />
+</p>
+Now using the canteen, right click on any water source block, and it will fill the canteen allowing you to drink from it! 
+<p align="center">
+<img width="960" alt="filling-canteen" src="https://github.com/user-attachments/assets/f56fbbd9-5086-4f7b-955c-0c79af740874" />
+</p>
+<p align="center"><i>
+Filling a canteen with water
+</p>
+Despite having a privative water source, drinking from a canteen will always give you the thirst effect, as the water is not purified. This issue cannot be solved until you can craft a furnace to get bottles.
+
+For the rest of the day, gather food as well as lots of wood, particularly enough wood and sticks to craft at least 3 more campfires. It is also a good idea to get plant fiber to craft silk for a bed, which will allow you to skip the nights to avoid freezing. As a bonus, if you acquire enough leather, you will even be able to craft leather armor, allowing you to avoid freezing altogether!
+<p align="center">
+<img width="236" height="112" alt="silk-recipe" src="https://github.com/user-attachments/assets/891d5b69-2d45-4dc0-ae13-20558e802ed6" />
+<img width="236" height="112" alt="bed-recipe" src="https://github.com/user-attachments/assets/bf1517c8-1dd6-43e9-acb1-9d21f054657b" />
+</p>
+<p align="center"><i>
+Crafting silk and a bed
+</p>
+<p align="center">
+<img width="1920" alt="campfires-galore" src="https://github.com/user-attachments/assets/a5836093-c720-4dc4-893c-f6bc54ecd56c" />
+</p>
+<p align="center"><i>
+Home sweet home
+</p>
+Now that it is nighttime again, start mining more cobblestone to craft a stone pickaxe.  
+
+
+
+To craft a stone pickaxe, you will need at least 24 cobblestone to craft a stone pickaxe.
+Start by turning your 24 hardened cobblestone into hardened cobblestone slabs. 
+<p align="center">
+<img width="236" height="112" alt="hardened-stone-slab-recipe" src="https://github.com/user-attachments/assets/9deba7e0-cca7-47ca-9038-8705fd273e4c" />
+</p>
+Next, using two of your hardened cobblestone slabs, place them on top of each other to form a block of hardened stone.
+<p align="center">
+<img width="960" alt="hardened-stone" src="https://github.com/user-attachments/assets/4442252f-577c-4b6c-95ce-eaecde8f3d2d" />
+</p>
+Finally, right click each hardened stone with a mattock, and it will drop one hardened stone! You only need to right click with the mattock when you make a hardened stone with hardened stone slabs, otherwise, you can just mine hardened stone after placing them down.  
+Using your new hardened stone, craft a stone pickaxe with two hardened stone slabs, a hardened stone, two plant fibers or string, and two sticks.
+<p align="center">
+<img width="236" height="112" alt="stone-pickaxe-recipe" src="https://github.com/user-attachments/assets/c02fd894-e6e4-4e5b-841b-18701a394226" />
+</p>
