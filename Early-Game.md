@@ -3,7 +3,7 @@
 alt="truesurvival-wiki-logo">
 </p>
 
-**Note: TrueSurvival is a total conversion of Minecraft, which makes the game much more difficult to complete and for an even harder challenge, play on hardcore! In this guide, I will NOT be playing on hardcore because I suck at this datapack 😔.**
+**Note: TrueSurvival is a total conversion of Minecraft, which makes the game much more difficult to complete and an even harder challenge on hardcore! In this guide, I will NOT be playing on hardcore because I suck at this datapack 😔.**
 
 # Before Starting
 Before you load into the world, it is important to know that you are on a strict timer to make and light a campfire by nightfall, or else you will likely freeze. This assumption is made that you have spawned in a moderate temperature biome. However spawning in cooler or warmer biomes will alter the effects of freezing and overheating, and wearing armor will affect you differently depending on the biome temperature. \
