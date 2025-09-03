@@ -1,3 +1,4 @@
-[Early Game](https://github.com/FlamingTaco113/TrueSurvival/wiki/Early-Game)\
-[Mid Game]()\
-[Late Game]()
+- [Home](https://github.com/FlamingTaco113/TrueSurvival/wiki/Home)
+- [Early Game](https://github.com/FlamingTaco113/TrueSurvival/wiki/Early-Game)
+- [Mid Game]()
+- [Late Game]()
