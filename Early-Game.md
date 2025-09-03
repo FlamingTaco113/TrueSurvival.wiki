@@ -47,7 +47,7 @@ Gathering sticks at a nearby tree
 </p>
 
 The flint knife is able to do a multitude of things, such as strip stripped logs into sticks, and more importantly, gathering plant fiber!
-By walking up to grass, ferns, etc, and right clicking, you will be able to harvest plant fiber, which can be used as a string replacement early on in game.
+By walking up to grass, ferns, etc, and right clicking, you will be able to harvest plant fiber, which can be used as a string replacement early on.
 Gather plant fiber until your knife breaks!
 <p align="center">
     <img width="960" src="https://github.com/user-attachments/assets/eca8b21d-ce5e-4de9-a39a-15d32890551d" 
