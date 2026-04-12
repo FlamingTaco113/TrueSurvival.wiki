@@ -166,4 +166,5 @@ Using your new hardened stone, craft a stone pickaxe with two hardened stone sla
 <img width="236" height="112" alt="stone-pickaxe-recipe" src="https://github.com/user-attachments/assets/c02fd894-e6e4-4e5b-841b-18701a394226" />
 </p>
 We are now in the stone age!
+
 [CONTINUE TO STONE AGE →](https://github.com/FlamingTaco113/TrueSurvival/wiki/Stone-Age)
