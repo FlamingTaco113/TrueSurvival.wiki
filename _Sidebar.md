@@ -1,4 +1,4 @@
 - [Home](https://github.com/FlamingTaco113/TrueSurvival/wiki/Home)
-- [Early Game](https://github.com/FlamingTaco113/TrueSurvival/wiki/Early-Game)
+- [Flint Age](https://github.com/FlamingTaco113/TrueSurvival/wiki/Flint-Age)
 - [Mid Game]()
 - [Late Game]()
