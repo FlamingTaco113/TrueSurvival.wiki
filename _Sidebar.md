@@ -1,4 +1,6 @@
 - [Home](https://github.com/FlamingTaco113/TrueSurvival/wiki/Home)
 - [Flint Age](https://github.com/FlamingTaco113/TrueSurvival/wiki/Flint-Age)
-- [Mid Game]()
-- [Late Game]()
+- [Stone Age](https://github.com/FlamingTaco113/TrueSurvival/wiki/Stone-Age)
+- [Iron Age](https://github.com/FlamingTaco113/TrueSurvival/wiki/Iron-Age)
+- [Tungsten Age](https://github.com/FlamingTaco113/TrueSurvival/wiki/Tungsten-Age)
+- [Hellsteel Age](https://github.com/FlamingTaco113/TrueSurvival/wiki/Hellsteel-Age)
