@@ -53,7 +53,7 @@ Gather plant fiber until your knife breaks!
     <img width="960" src="https://github.com/user-attachments/assets/eca8b21d-ce5e-4de9-a39a-15d32890551d" 
 alt="gathering-plant-fiber">
 </p>
-<p align="center"><b>
+<p align="center"><i>
 Gathering plant fiber from nearby grass
 </p>
 
@@ -165,3 +165,5 @@ Using your new hardened stone, craft a stone pickaxe with two hardened stone sla
 <p align="center">
 <img width="236" height="112" alt="stone-pickaxe-recipe" src="https://github.com/user-attachments/assets/c02fd894-e6e4-4e5b-841b-18701a394226" />
 </p>
+We are now in the stone age!
+[CONTINUE TO STONE AGE →](https://github.com/FlamingTaco113/TrueSurvival/wiki/Stone-Age)
